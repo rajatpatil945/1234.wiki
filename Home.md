@@ -18,7 +18,8 @@
 * Vertech Solutions [vertechsolutions.com](https://www.vertechsolutions.in/)
 * Amazon [Link](https://www.amazon.in/)
 * Science learn [Link](https://www.sciencelearn.org.nz/topics/engineering)
-
+* Science buddies [Link](https://www.sciencebuddies.org/science-fair-projects/project-ideas/ApMech_p052/build-ball-launcher)
+* Flipkart [Link](https://www.flipkart.com/?gclid=Cj0KCQiAsbrxBRDpARIsAAnnz_P0hU9oFjNVtF-vwIg6vyq_qd2zmXRnFPsoxkyj4pa_qDVG2rU3pOYaAq3jEALw_wcB&ef_id=Cj0KCQiAsbrxBRDpARIsAAnnz_P0hU9oFjNVtF-vwIg6vyq_qd2zmXRnFPsoxkyj4pa_qDVG2rU3pOYaAq3jEALw_wcB:G:s&s_kwcid=AL!739!3!326505318642!e!!g!!flipkart&semcmpid=sem_8024046704_brand_eta_goog)
 
 
   
